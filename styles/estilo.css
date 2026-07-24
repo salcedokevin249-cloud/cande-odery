@@ -1,0 +1,452 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    
+    font-family: "Montserrat", sans-serif;
+    background-color: #FFF1DE;
+    
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1{
+    font-family: "Amatic SC", sans-serif;
+    font-size: 5rem;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+.logo-principal{
+    width: 990px;
+    max-width: 90%;
+    height: auto;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background: #000;
+    height: 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    width: 900px;
+    align-items: center;
+    gap: 400px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.nav-links a:hover{
+    color: #d8b48a;
+}
+
+/* BOTÓN WHATSAPP */
+
+.btn-wsp{
+    background-color: #25D366;
+    color: white !important;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn-wsp:hover{
+    background-color: #1EBE57;
+    color: white !important;
+    transform: scale(1.05);
+}
+
+
+
+.stock{
+    width: 90%;
+    max-width: 1000px;
+    margin: 60px auto;
+}
+
+.stock h2{
+    font-family: "Amatic SC", sans-serif;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 5rem;
+    text-decoration: underline;
+}
+
+.card-producto{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+
+    width: 100%;
+    max-width: 100%;
+
+    margin: 30px auto;
+
+    background-color: #FFF1DE;
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.card-producto img{
+    flex: 0 0 35%;
+    width: 35%;
+    display: block;
+    object-fit: cover;
+
+
+}
+
+.info-producto{
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.info-producto h3{
+    font-size: 1.8rem;
+}
+
+.info-producto p{
+    font-size: 1.2rem;
+}
+
+.precio{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.btn-pedir{
+    width: fit-content;
+
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+
+    padding: 12px 24px;
+    border-radius: 30px;
+
+    font-weight: bold;
+    font-size: 1.4rem;
+    margin-top: 25px;
+
+    transition: .3s;
+}
+
+.btn-pedir:hover{
+    background-color: #1EBE57;
+    transform: scale(1.05);
+}
+
+.limon{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    
+}
+
+
+
+
+
+/* ===================================== */
+/* MÓVIL PEQUEÑO */
+/* 320px - 479px */
+/* ===================================== */
+
+@media (min-width:320px) and (max-width:479px){
+
+    .navbar{
+        height:60px;
+    }
+
+    .nav-links{
+        width:100%;
+        gap:20px;
+        padding:0 15px;
+    }
+
+    .nav-links a{
+        font-size:.9rem;
+    }
+
+    .btn-wsp{
+        padding:8px 12px;
+        font-size:.8rem;
+    }
+
+    .hero{
+        padding:40px 15px;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .logo-principal{
+        width:220px;
+    }
+
+    .stock{
+        width:95%;
+    }
+
+    .stock h2{
+        font-size:3rem;
+    }
+
+    .card-producto{
+        display: flex;
+    flex-direction: row;
+    align-items: stretch;
+
+    width: 100%;
+    max-width: 100%;
+    min-height: 180px;
+
+    overflow: hidden;
+ }
+
+    .card-producto img{
+        flex: 0 0 38%;
+    width: 40%;
+    height: auto;
+    max-width: 40%;
+    display: block;
+    object-fit: cover;
+    }
+
+    .info-producto{
+        flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 10px;
+    }
+
+    .info-producto h3{
+        
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+
+    .info-producto p{
+        font-size: .85rem;
+        margin-bottom: 10px;
+    }
+
+    .precio{
+        font-size:1.1rem;
+    }
+
+    .btn-pedir{
+        width:100%;
+    font-size:.9rem;
+    margin-top:10px;
+    }
+
+}
+
+@media (min-width:480px) and (max-width:767px){
+
+    .nav-links{
+        width:100%;
+        gap:40px;
+    }
+
+    .nav-links a{
+        font-size:1.1rem;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .logo-principal{
+        width:320px;
+    }
+
+    .stock h2{
+        font-size:3.5rem;
+        margin-bottom: 90px;
+    }
+
+    .card-producto{
+        width:100%;
+        margin-top: 50px;
+    }
+
+    .card-producto img{
+        width:auto;
+        height:auto;
+        object-fit: cover;
+        max-width: 250px;
+    }
+
+    .info-producto{
+        
+        align-items:center;
+        text-align:center;
+    }
+    
+    .info-producto h3{
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+
+    }
+
+    .info-producto p{
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+
+    .precio{
+        font-size:1.1rem;
+    }
+
+    .btn-pedir{
+        width:100%;
+    font-size:.9rem;
+    margin-top:20px;
+    }
+
+
+}
+
+@media (min-width:768px) and (max-width:1023px){
+
+    .nav-links{
+        width:700px;
+        gap:120px;
+    }
+
+    .hero h1{
+        font-size:4rem;
+    }
+
+    .logo-principal{
+        width:600px;
+    }
+
+    .stock{
+        max-width:750px;
+    }
+
+    .stock h2{
+        font-size:4rem;
+    }
+
+    .card-producto{
+        width:100%;
+    }
+
+    .card-producto img{
+        width:280px;
+    }
+
+    .info-producto h3{
+        font-size:1.6rem;
+    }
+    .btn-pedir{
+        width:100%;
+        text-align:center;
+        font-size:1.2rem;
+    }
+
+}
+
+
+@media (min-width:1024px) and (max-width:1199px){
+
+    .nav-links{
+        width:850px;
+        gap:250px;
+    }
+
+    .logo-principal{
+        width:850px;
+    }
+
+    .card-producto{
+        width:900px;
+    }
+
+    .card-producto img{
+        width:320px;
+    }
+    .btn-pedir{
+        width:100%;
+        text-align:center;
+        font-size:1.2rem;
+    }
+
+}
+
+@media (min-width: 1200px) {
+
+}
+
+    .nav-links{
+        width:900px;
+        justify-content: space-evenly;
+        gap:0;
+    }
+
+    .logo-principal{
+        width:990px;
+    }
+
+    .card-producto{
+        width:900px;
+    }
+
+    .card-producto img{
+        width:310px;
+    }
+    .btn-pedir{
+        width:100%;
+        text-align:center;
+        font-size:1.2rem;
+    }
+
